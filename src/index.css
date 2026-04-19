@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins";
+  list-style: none;
+} /*Xóa style mặc định của trình duyệt đồng nhất margin: 0, padding: 0, box-sizing: border-box, font-family: <tùy> , list style: none*/
+
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #29353c;
+  color: #ccc;
+}
+
+.card-container{
+  background-color: #1a1919;
+  padding: 24px 30px;
+  border-radius: 8px;
+  width: 500px;
+}
+
+.card-container .header{
+  margin-bottom: 20px;
+}
+
+.card-container .header{
+  font-size: 24px;
+}
+
+.card-container .header p{
+  font-size: 17px;
+  letter-spacing: 1px; /*Khoảng cách giữa các chữ cái*/
+  color: aliceblue;
+  margin: 4px;
+} 
+
+.card-container .questions{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card-container .questions li{
+  background-color: #2c089f;
+  padding: 16px;
+  border-radius: 10px;
+  cursor: pointer; /*Khi hover chuột vào sẽ có hình bàn tay để bấm*/
+}
+
+button{
+  margin-top: 20px;
+  padding: 14px 22px;
+  border: transparent; /*Trong suốt*/
+  border-radius: 8px;
+  background-color: #29353c;
+  color: azure;
+  cursor: pointer;
+}
+
+.correct{
+  border: 2px solid #0af554;
+  color: rgb(21, 230, 21);
+} 
+.incorrect{
+  border: 2px solid #e90202;
+  color: rgb(205, 75, 28);
+} 
