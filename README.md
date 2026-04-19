@@ -1,18 +1,64 @@
-# React + Vite
+# Quiz Web App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Giới thiệu
 
-Currently, two official plugins are available:
+Quiz Web App là một ứng dụng trắc nghiệm đơn giản được xây dựng bằng React. Ứng dụng cho phép người dùng trả lời các câu hỏi, kiểm tra đáp án đúng/sai và hiển thị điểm số sau khi hoàn thành.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tính năng
 
-## React Compiler
+* Hiển thị câu hỏi và các lựa chọn
+* Chọn đáp án bằng cách click
+* Tự động kiểm tra đúng / sai
+* Hiển thị điểm số sau khi hoàn thành
+* Chuyển sang câu hỏi tiếp theo
+* Reset lại bài quiz
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Công nghệ sử dụng
 
-Note: This will impact Vite dev & build performances.
+* ReactJS
+* JavaScript (ES6+)
+* CSS
 
-## Expanding the ESLint configuration
+## Cách chạy dự án
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Clone repository
+
+```bash
+git clone https://github.com/leloc6112004-hash/quiz-web.git
+```
+
+### 2. Cài đặt dependencies
+
+```bash
+npm install
+```
+
+### 3. Chạy project
+
+```bash
+npm start
+```
+
+Ứng dụng sẽ chạy tại:
+http://localhost:3000
+
+## Cấu trúc thư mục
+
+* src/
+
+  * App.js: Component chính
+  * questions.js: Dữ liệu câu hỏi
+  * index.js: Entry point
+
+## Hướng phát triển
+
+* Thêm nhiều câu hỏi hơn
+* Thêm timer cho mỗi câu hỏi
+* Lưu điểm số người dùng
+* Giao diện đẹp hơn
+
+## Tác giả
+
+* Le Huu Loc
+
+---
